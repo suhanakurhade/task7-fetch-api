@@ -1,0 +1,99 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #eef2f3;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    color: white;
+    padding: 40px 0;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-weight: 300;
+}
+
+/* BUTTON */
+.btn-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#reloadBtn {
+    background: #4e73df;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+#reloadBtn:hover {
+    background: #2e59d9;
+}
+
+/* GRID */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* USER CARD */
+.user-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.user-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.2);
+}
+
+.user-card h3 {
+    margin: 0 0 10px;
+    color: #4e73df;
+    font-size: 22px;
+}
+
+.user-card p {
+    margin: 5px 0;
+    color: #555;
+}
+
+/* LOADER */
+.loader {
+    margin: 30px auto;
+    border: 6px solid #ddd;
+    border-top: 6px solid #4e73df;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
